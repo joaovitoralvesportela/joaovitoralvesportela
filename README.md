@@ -66,7 +66,7 @@ Atualmente, estudo e pratico desenvolvimento com **Java, Python, JavaScript, Rus
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joaovitoralvesportela&theme=react-dark&area=true&hide_border=true&radius=16" height="300" alt="Gráfico de atividade no GitHub" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=joaovitoralvesportela&theme=react-dark&area=true&hide_border=true&radius=16" height="300" alt="Gráfico de atividade no GitHub" />
 
 </div>
 
