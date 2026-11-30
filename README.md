@@ -11,7 +11,7 @@
 
 ## 🚀 Sobre mim
 
-Sou estudante de desenvolvimento de sistemas e apaixonado por tecnologia. Gosto de transformar problemas em soluções por meio de software, explorando desde interfaces desktop e web até sistemas embarcados e algoritmos.
+Sou estudante de desenvolvimento de sistemas e apaixonado por tecnologia. Gosto de transformar problemas em soluções por meio de software, explorando desde interfaces desktop e web até sistemas com diferentes níveis de complexidade.
 
 Atualmente, estudo e pratico desenvolvimento com **Java, Python, JavaScript, Rust e HTML/CSS**, além de bancos de dados como **MySQL e PostgreSQL**.
 
@@ -57,9 +57,8 @@ Atualmente, estudo e pratico desenvolvimento com **Java, Python, JavaScript, Rus
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/joaovitoralvesportela/joaovitoralvesportela/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-
-<img src="https://raw.githubusercontent.com/joaovitoralvesportela/joaovitoralvesportela/languages-output/languages.svg?locale=pt-BR&hide_title=false&layout=compact&langs_count=8&theme=github_dark" alt="Linguagens mais usadas" />
+<img src="https://github-readme-stats.vercel.app/api?username=joaovitoralvesportela&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" height="180" alt="Estatísticas do GitHub" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaovitoralvesportela&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=pt-br" height="180" alt="Linguagens mais usadas" />
 
 </div>
 
@@ -67,7 +66,7 @@ Atualmente, estudo e pratico desenvolvimento com **Java, Python, JavaScript, Rus
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/joaovitoralvesportela/joaovitoralvesportela/activity-graph-output/activity-graph.svg?radius=16&theme=react&area=true&order=5" height="300" alt="Gráfico de atividade" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=joaovitoralvesportela&theme=react-dark&area=true&hide_border=true&radius=16" height="300" alt="Gráfico de atividade no GitHub" />
 
 </div>
 
@@ -75,7 +74,7 @@ Atualmente, estudo e pratico desenvolvimento com **Java, Python, JavaScript, Rus
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/joaovitoralvesportela/joaovitoralvesportela/snake-output/snake.svg" alt="Animação das contribuições" />
+<img src="https://github.com/joaovitoralvesportela/joaovitoralvesportela/blob/output/github-contribution-grid-snake.svg" alt="Animação das contribuições" />
 
 </div>
 
@@ -84,6 +83,7 @@ Atualmente, estudo e pratico desenvolvimento com **Java, Python, JavaScript, Rus
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-joaovitoralvesportela-181717?style=for-the-badge&logo=github)](https://github.com/joaovitoralvesportela)
+[![E-mail](https://img.shields.io/badge/E--mail-portelajose51%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:portelajose51@gmail.com)
 
 </div>
 
